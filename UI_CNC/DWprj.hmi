@@ -6,7 +6,9 @@ ProVersion=645
 SCREENDSIZE=800X480
 SPADDRESS=5000
 [IMG]
-1=dashboard.bmp
+1=login.png
+2=dashboard.bmp
 3=prod_entry.bmp
-2=downtime.bmp
-4=keyboard.bmp
+4=downtime.bmp
+20=keyboard.jpg
+21=keyboardbg.jpg
